@@ -1,0 +1,10 @@
+{
+  "total_trades": 211218,
+  "unique_traders": 32,
+  "unique_coins": 246,
+  "date_start": "2023-05-01",
+  "date_end": "2025-05-01",
+  "best_sentiment_pnl": "Extreme Greed",
+  "best_winrate_sent": "Extreme Greed",
+  "suspicious_traders": 6
+}

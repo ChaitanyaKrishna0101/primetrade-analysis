@@ -1,0 +1,4 @@
+SCI_type,count,avg_total_pnl,median_total_pnl
+Contrarian (SCI>1.2),6,748272.6527941666,492040.407598
+Momentum (SCI<0.8),5,163839.5658136,126578.942134
+Neutral (0.8-1.2),20,246158.2351326,120598.015663

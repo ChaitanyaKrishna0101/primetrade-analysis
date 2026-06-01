@@ -1,0 +1,3 @@
+is_transition_day,avg_pnl,win_rate,trades,label,win_rate_pct
+False,95.11799959559532,0.8356575875486382,64250,Normal Day,83.6
+True,103.1867771291343,0.8261605897589162,40152,Transition Day,82.6
